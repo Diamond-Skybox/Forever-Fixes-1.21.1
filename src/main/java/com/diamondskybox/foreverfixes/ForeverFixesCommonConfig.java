@@ -514,6 +514,12 @@ public final class ForeverFixesCommonConfig
 					"cluster, yet pathed to every one around it once a second; about a third of the server thread in a crystal cave).")
 			.define("galosphere.skipWastedSensorPaths", true);
 
+	public static final ModConfigSpec.BooleanValue EMBERS_SERVER_SAFE_CAPABILITIES = B
+			.comment("Embers: its Ember lookup no longer breaks on a dedicated server when a worn or carried item's class has client-only",
+					"method types (Iron's spellbooks, OpenComputers items...). It threw there, so the Blazing Ray, Cinder Staff and jar-powered",
+					"tools did nothing for anyone wearing a spellbook.")
+			.define("embers.serverSafeCapabilityLookup", true);
+
 	public static final ModConfigSpec.IntValue VERTICAL_TICK_RANGE = B
 			.comment("Mobs more than this many blocks above or below every player within simulation distance (horizontally) are not ticked:",
 					"no AI, movement, ageing or breeding until a player comes within range. Chunks tick as whole columns, so in a tall",

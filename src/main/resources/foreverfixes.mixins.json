@@ -53,6 +53,7 @@
     "vanilla.MixinSavedDataFreshTagNoCopy",
     "vanilla.MixinServerLevelVerticalTickRange",
     "galosphere.MixinNearestBlockSensorPaths",
+    "embers.MixinCapabilityCompatServerSafe",
     "skeletonsrising.MixinTheFamilyReunionDemandsProcedure",
     "skeletonsrising.MixinSoulTerrorOnEntityTickUpdateProcedure",
     "createnuclear.MixinRadiationCapability",
