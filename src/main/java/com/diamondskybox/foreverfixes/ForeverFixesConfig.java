@@ -238,6 +238,11 @@ public final class ForeverFixesConfig
 					"all of them for the rest of the session; animators not drawn for animatorIdleSeconds are skipped until drawn again.")
 			.define("ntgl.tickOnlyDrawnAnimators", true);
 
+	public static final ModConfigSpec.BooleanValue CRUMBLING_FORMAT_GUARD = B
+			.comment("Block-breaking cracks are only mirrored onto block-entity render types whose vertices carry a normal and light.",
+					"Others (Embers' Crystal Cell crystal) crashed the client the moment someone started breaking the block.")
+			.define("rendering.crumblingFormatGuard", true);
+
 	public static final ModConfigSpec.BooleanValue LIVINGWIND_SKY_COLUMN_CACHE = B
 			.comment("Living Wind: answer its sky check (shelter survey, caves, particle wind) from a per-column cache.",
 					"Where vanilla says no sky, Living Wind climbed each column block by block up to the heightmap top for every probe and",

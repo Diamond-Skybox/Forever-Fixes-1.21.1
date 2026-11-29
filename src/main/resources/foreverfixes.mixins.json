@@ -96,6 +96,7 @@
     "waveycapes.MixinCustomCapeRenderLayer",
     "waveycapes.MixinCustomCapeRenderer",
     "vanilla.MixinGameRenderer",
+    "vanilla.MixinRenderTypeCrumblingFormat",
     "vanilla.MixinOptionsKeybinds",
     "sodium.MixinOcclusionCuller",
     "travelerstitles.MixinTitleRenderManager",
