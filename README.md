@@ -15,6 +15,8 @@ applies when the mods it patches are installed; the client-side fixes can be swi
 - Better Inventory: Chromeware's Cyberware button is a Surgery Chair icon in the gutter with the other mods' buttons.
 - Chromeware first person: implant hardware stays on MCA's arm (it drew on the vanilla arm while MCA showed its own), and arms
   carrying hardware sit further apart instead of meeting in the middle (`chromeware.firstPersonArmSpread`, client config).
+- Chromeware + MCA: the optic customisation screen (turning head preview and eye-placement grid) shows the MCA face, skin,
+  clothing and hair instead of the Minecraft skin.
 - Mo' Bends + MCA: players keep their MCA body.
 - Punchy + MCA: first-person arms show the MCA look instead of the Minecraft skin.
 - Paraglider + Mo' Bends / Punchy: the open paraglider is held above the head while gliding, in third person (Mo' Bends'

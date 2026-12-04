@@ -90,6 +90,8 @@
     "mealmasterystations.MixinDiegesisMealMastery"
   ],
   "client": [
+    "chromewaremca.MixinImplantPreviewMcaHead",
+    "chromewaremca.MixinEyeEditorMcaFace",
     "engtoolupmanual.MixinEngToolUpManualWait",
     "sableflywheel.MixinSableFlywheelLightStorage",
     "mobends.MixinArmorModelApiCompat",
