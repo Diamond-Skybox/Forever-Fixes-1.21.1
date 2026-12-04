@@ -24,6 +24,7 @@ public final class ForeverFixesMixinPlugin implements IMixinConfigPlugin
 			Map.entry("mobends", List.of("mobends")),
 			Map.entry("waveycapes", List.of("waveycapes", "mobends")),
 			Map.entry("sodium", List.of("sodium")),
+			Map.entry("c2meopencl", List.of("c2me_opts_accel_opencl")),
 			Map.entry("bettercombat", List.of("bettercombat")),
 			Map.entry("travelerstitles", List.of("travelerstitles")),
 			Map.entry("cosmonautics", List.of("dimensional_sable", "rocketnautics")),

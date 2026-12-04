@@ -67,6 +67,8 @@ applies when the mods it patches are installed; the client-side fixes can be swi
   until Distant Horizons draws again.
 - Tall worlds (JJThunder): the far clip plane is raised so mountain tops stay visible.
 - Sodium: terrain more than one render distance above or below the camera no longer disappears.
+- C2ME OpenCL: dimensions whose default block is air (Stargate Journey's Destiny) no longer freeze the server the first
+  time a chunk generates there.
 - Sable + Flywheel (Create): ships' and the world's Flywheel lighting updates no longer build a Java stream for every
   neighbouring section of every light change (the render thread waited on it for close to a third of each frame).
 - Simulated Coasters: no second flush of the world buffer every frame when there are no coasters to draw (with Iris it
