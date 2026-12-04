@@ -19,6 +19,10 @@ applies when the mods it patches are installed; the client-side fixes can be swi
   clothing and hair instead of the Minecraft skin.
 - Mo' Bends + MCA: players keep their MCA body.
 - Punchy + MCA: first-person arms show the MCA look instead of the Minecraft skin.
+- Punchy: the first-person item blacklist check is remembered per item instead of re-matched several times a frame (about 5%
+  of the render thread).
+- Apprentice Codex + Better Combat: weapon lookups no longer copy every held item's data to see whether it is an overcharged
+  Spellcharged Greatsword (about 4% of the render thread on a dedicated-server client).
 - Paraglider + Mo' Bends / Punchy: the open paraglider is held above the head while gliding, in third person (Mo' Bends'
   gliding pose plays again) and in first person (Punchy no longer pulls it down into the hand).
 - Punchy: armor that draws its own model (RPG series, e.g. Crusader) gets no black sleeve on the first-person arms.

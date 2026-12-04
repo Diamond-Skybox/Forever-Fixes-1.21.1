@@ -5,6 +5,7 @@
   "compatibilityLevel": "JAVA_21",
   "plugin": "com.diamondskybox.foreverfixes.ForeverFixesMixinPlugin",
   "mixins": [
+    "apprenticecodex.MixinSpellchargedGreatswordCheck",
     "c2meopencl.AccessorCLBlockStateMappings",
     "c2meopencl.MixinCLBlockStateMappingsDefaultBlock",
     "simpleclouds.AccessorCloudManagerLevel",
@@ -90,6 +91,7 @@
     "mealmasterystations.MixinDiegesisMealMastery"
   ],
   "client": [
+    "punchyperf.MixinPunchyBlacklistCache",
     "chromewaremca.MixinImplantPreviewMcaHead",
     "chromewaremca.MixinEyeEditorMcaFace",
     "engtoolupmanual.MixinEngToolUpManualWait",
