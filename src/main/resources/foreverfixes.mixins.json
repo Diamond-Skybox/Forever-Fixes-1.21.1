@@ -35,6 +35,8 @@
     "gyro.MixinGyroscopeBlockEntity",
     "sable.MixinServerLevelPlot",
     "sable.MixinEntityRunawayCollide",
+    "integrateddynamics.MixinVoxelShapeComponentsAim",
+    "integrateddynamics.MixinNetworkKillMissingPart",
     "sable.MixinSubLevelPhysicsSystemDeferBlockChanges",
     "scalablelux.MixinStarLightEngine",
     "traveloptics.MixinTOLootModifiers",

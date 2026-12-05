@@ -30,6 +30,11 @@ applies when the mods it patches are installed; the client-side fixes can be swi
 - Embers + Sable: particles from Embers blocks on a ship follow the ship instead of staying where they appeared.
 - Sable: breaking blocks off a ship no longer freezes the server. Items left with an impossible position or movement (from an
   empty split-off sub-level) are stopped before collision, which would otherwise sweep billions of blocks in one tick.
+- Integrated Dynamics: cables, parts and facades can be right-clicked and broken from anywhere the crosshair is on them. On a
+  dedicated server the aim now starts at the MCA body's eye height the client uses, and on Sable ships it follows the ship's
+  rotation.
+- Integrated Dynamics: a network shutting down no longer crashes the server when one of its parts' blocks vanished without
+  notice (TNT splitting a Sable ship).
 - Paraglider + Mo' Bends / Punchy: the open paraglider is held above the head while gliding, in third person (Mo' Bends'
   gliding pose plays again) and in first person (Punchy no longer pulls it down into the hand).
 - Punchy: armor that draws its own model (RPG series, e.g. Crusader) gets no black sleeve on the first-person arms.

@@ -94,6 +94,7 @@ public final class ForeverFixesMixinPlugin implements IMixinConfigPlugin
 			Map.entry("galosphere", List.of("galosphere")),
 			Map.entry("embers", List.of("embers")),
 			Map.entry("emberssable", List.of("embers", "sable")),
+			Map.entry("integrateddynamics", List.of("integrateddynamics")),
 			Map.entry("stockmarketah", List.of("stockmarket", "create_auction_house")),
 			Map.entry("waystonesuiplus", List.of("waystonesuiplus", "waystones")),
 			Map.entry("technonw", List.of("technonw", "waystones", "numismatics")),
