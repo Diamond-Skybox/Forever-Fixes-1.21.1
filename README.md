@@ -23,6 +23,8 @@ applies when the mods it patches are installed; the client-side fixes can be swi
   of the render thread).
 - Apprentice Codex + Better Combat: weapon lookups no longer copy every held item's data to see whether it is an overcharged
   Spellcharged Greatsword (about 4% of the render thread on a dedicated-server client).
+- Create: Step Up: sitting at a mech controller no longer crashes a dedicated server (the controller's status update loaded a
+  client-only class).
 - Paraglider + Mo' Bends / Punchy: the open paraglider is held above the head while gliding, in third person (Mo' Bends'
   gliding pose plays again) and in first person (Punchy no longer pulls it down into the hand).
 - Punchy: armor that draws its own model (RPG series, e.g. Crusader) gets no black sleeve on the first-person arms.

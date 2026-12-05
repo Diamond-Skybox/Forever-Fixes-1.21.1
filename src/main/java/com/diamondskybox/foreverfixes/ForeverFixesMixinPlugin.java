@@ -80,6 +80,7 @@ public final class ForeverFixesMixinPlugin implements IMixinConfigPlugin
 			Map.entry("punchyarmor", List.of("punchy")),
 			Map.entry("punchyperf", List.of("punchy")),
 			Map.entry("apprenticecodex", List.of("apprenticecodex")),
+			Map.entry("stepup", List.of("roboleg")),
 			Map.entry("paragliderpunchy", List.of("paraglider", "punchy")),
 			Map.entry("genderarmor", List.of("mcabp", "armor_model_api")),
 			Map.entry("traveloptics", List.of("traveloptics")),

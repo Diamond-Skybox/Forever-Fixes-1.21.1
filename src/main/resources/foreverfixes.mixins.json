@@ -6,6 +6,7 @@
   "plugin": "com.diamondskybox.foreverfixes.ForeverFixesMixinPlugin",
   "mixins": [
     "apprenticecodex.MixinSpellchargedGreatswordCheck",
+    "stepup.MixinSynchronizerServerTick",
     "c2meopencl.AccessorCLBlockStateMappings",
     "c2meopencl.MixinCLBlockStateMappingsDefaultBlock",
     "simpleclouds.AccessorCloudManagerLevel",
