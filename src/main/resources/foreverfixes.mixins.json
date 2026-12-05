@@ -183,6 +183,7 @@
     "chromewaredoppel.MixinSandevistanAfterimagesDoppel",
     "simpleclouds.MixinWorldEffectsRgbStormTint",
     "simpleclouds.MixinWorldEffectsThunder",
+    "simpleclouds.MixinCloudMeshGeneratorStaleChunks",
     "schoarfrost.MixinHoarfrostClientWeatherFair",
     "hoarfrost.MixinSnowCoverStepOnLayers",
     "hoarfrost.MixinSnowSkyUngreyKeepsHue",

@@ -35,6 +35,8 @@ applies when the mods it patches are installed; the client-side fixes can be swi
   rotation.
 - Integrated Dynamics: a network shutting down no longer crashes the server when one of its parts' blocks vanished without
   notice (TNT splitting a Sable ship).
+- Simple Clouds: cloud chunks out of view no longer keep old meshes. Frozen cloud patches (after travelling) and cloud shadows
+  that never move (also while standing still) are cleared; chunks come back with the normal fade-in when seen again.
 - Paraglider + Mo' Bends / Punchy: the open paraglider is held above the head while gliding, in third person (Mo' Bends'
   gliding pose plays again) and in first person (Punchy no longer pulls it down into the hand).
 - Punchy: armor that draws its own model (RPG series, e.g. Crusader) gets no black sleeve on the first-person arms.
