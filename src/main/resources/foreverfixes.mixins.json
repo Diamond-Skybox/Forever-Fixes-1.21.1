@@ -58,6 +58,8 @@
     "vanilla.MixinServerLevelVerticalTickRange",
     "galosphere.MixinNearestBlockSensorPaths",
     "embers.MixinCapabilityCompatServerSafe",
+    "emberssable.MixinSubLevelCompatContainer",
+    "emberssable.MixinSubLevelParticleUtil",
     "skeletonsrising.MixinTheFamilyReunionDemandsProcedure",
     "skeletonsrising.MixinSoulTerrorOnEntityTickUpdateProcedure",
     "createnuclear.MixinRadiationCapability",

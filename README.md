@@ -25,6 +25,9 @@ applies when the mods it patches are installed; the client-side fixes can be swi
   Spellcharged Greatsword (about 4% of the render thread on a dedicated-server client).
 - Create: Step Up: sitting at a mech controller no longer crashes a dedicated server (the controller's status update loaded a
   client-only class).
+- Embers + Sable: on a dedicated server the Tinker Hammer links ejectors, emitters and relays on ships again, and they fire to
+  targets there (Embers' ship lookup tripped over a client-only Sable method).
+- Embers + Sable: particles from Embers blocks on a ship follow the ship instead of staying where they appeared.
 - Paraglider + Mo' Bends / Punchy: the open paraglider is held above the head while gliding, in third person (Mo' Bends'
   gliding pose plays again) and in first person (Punchy no longer pulls it down into the hand).
 - Punchy: armor that draws its own model (RPG series, e.g. Crusader) gets no black sleeve on the first-person arms.
